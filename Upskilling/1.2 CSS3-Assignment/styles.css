@@ -1,0 +1,201 @@
+/* Header Styles */
+#welcomeBanner{
+    background-color: rgba(0,123,255,0.8);
+    /* background: linear-gradient(to right, #007BFF, #00BFFF); */
+    color: white;
+    padding: 20px;
+}
+/* Highlight Section */
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+    color: black;
+}
+/* Event Image Styles */
+.eventImage{
+    border:3px solid black;
+    width: 100%;
+    height: 200px;
+    object-fit:cover;
+}
+/* Form Styles */
+input,select,textarea{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.card:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2{
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+h1,h2,p{
+    font-family: Arial, sans-serif;
+}
+
+/* Event Cards */
+.card{
+    background-color: white;
+}
+
+/* Footer Styling */
+footer{
+    background-color: #222;
+    color: white;
+}
+
+/* Heading Styles */
+h1{
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Paragraph Styling */
+p{
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+/* Event Card Titles */
+.card-title{
+    text-transform: uppercase;
+}
+
+/* Registration Form */
+form{
+    padding:20px;
+    margin-top: 20px;
+    border: 2px solid gray;
+}
+
+/* Event Table Styling */
+.eventTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.eventTable th, .eventTable td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.eventTable th {
+    background-color: #007BFF;
+    color: white;
+}
+
+.eventTable tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+.card {
+    background-color: white;
+    margin: 15px;
+    padding: 10px;
+    border:2px solid #ddd;
+}
+
+input:focus, textarea:focus, select:focus{
+    outline: 2px solid blue;
+}
+
+.hiddenBox{
+    visibility:hidden;
+}
+.noneBox{
+    display:none;
+}
+.hiddenBox, .noneBox{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Community Bulletin */
+.newsArticle{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+}
+
+/* Navigation Menu */
+.navMenu{
+    justify-content:center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+.navMenu li{
+    padding: 5px 10px;
+}
+.navMenu li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.navMenu li a:hover{
+    color: yellow !important;
+}
+.navMenu li a:active{
+    color: red !important;
+}
+.navMenu li a:visited{
+    color: lightgray !important;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+    /* Navigation vertical */
+    .navMenu{
+        flex-direction: column;
+        gap: 10px;
+    }
+    /* Smaller headings */
+    h1{
+        font-size: 28px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    p{
+        font-size: 14px;
+    }
+    /* Flexible images */
+    .eventImage{
+        width: 100%;
+        height: 200px;
+        object-fit:cover;
+    }
+    /* Community bulletin single column */
+    .newsArticle{
+        column-count: 1;
+    }
+}
+
+body{
+    /* background-image: url("https://th.bing.com/th/id/OIP.hbCxSKxDTqV46lhmiS3JegHaE8?w=276&h=184&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"); */
+    background-color: #f4f4f4;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+}
+.highlight{
+    font-style: italic;
+}
+
+html{
+    scroll-behavior:smooth;
+}
